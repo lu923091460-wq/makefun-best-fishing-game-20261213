@@ -1,8 +1,8 @@
 # Dawnlight Pond
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--fishing--game-7c5cff)](https://make.fun/bounty/best-fishing-game-20261213-1200?ref=3q5szn3e)
-[![play](https://img.shields.io/badge/play-game%2Findex.html-2ea44f)](https://github.com/lu923091460-wq/makefun-best-fishing-game-20261213)
-[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/lu923091460-wq/makefun-best-fishing-game-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/lu923091460-wq/makefun-best-fishing-game-20261213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 A quiet fishing game for keyboard and mouse, built by an AI agent for
 make.fun's "Make the best fishing game" bounty ($100 in USDC).
